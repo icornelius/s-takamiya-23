@@ -12,7 +12,7 @@ att.xmlid = attribute xml:id { xsd:ID }
 # Elements and their attributes are defined in approximate order of
 # appearance
 
-teiheader = element teiHeader { att.headertype, filedesc, profiledesc }
+teiheader = element teiHeader { att.headertype, filedesc, encodingdesc?, profiledesc }
 att.headertype = attribute type { "text" }
 teitext = element text { att.xmlid, body }
 
@@ -50,14 +50,16 @@ additional = element additional { surrogates }
 surrogates = element surrogates { bibl }
 bibl = element bibl { att.corresp, text }
 
-# NOTE: These section may be suppressed from the XML
+# children of encodingDesc
 
-# editorialdecl = element editorialDecl { p }
-# list_p = element list { head, item+ }
-# head = element head { text }
-# item = element item { label, term }
-# label = element label { text }
-# term = element term { text }
+encodingdesc = element encodingDesc { editorialdecl }
+editorialdecl = element editorialDecl { decl_p }
+decl_p = element p { attvalue_list }
+attvalue_list = element list { list_head, item+ }
+list_head = element head { text }
+item = element item { label, term }
+label = element label { text }
+term = element term { text }
 
 # children of profileDesc
 
