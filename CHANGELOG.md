@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - `takamiya-23.rnc`: Allow an optional `<encodingDesc>` in the `<teiHeader>` (475f3d9)
+- `transcription-takamiya-23.xml`, `takamiya-23.rnc`: Make the `<teiHeader>` conform to TEI P5 (1ec76bb). It no longer has `@type`. `<editionStmt>` holds `<edition>` in place of `<title>`. `<distributor>` precedes `<date>`. `<license>` is spelled `<licence>`. The paragraph in `<sourceDesc>` is divided between `<surrogates>` and `<editorialDecl>`. `<handNotes>` declaring `hand1` and `handx` replaces `<handList>`
 
 ### Fixed
 
