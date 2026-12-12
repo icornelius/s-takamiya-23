@@ -13,6 +13,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - `takamiya-23.rnc`: Allow an optional `<encodingDesc>` in the `<teiHeader>` (475f3d9)
 
+### Fixed
+
+- `takamiya-23.rnc`: Allow `<trailer>` only at the end of a `<div1>`, followed by nothing but milestones, forme work or marginalia, as TEI requires (ecda24e)
+
 ## [0.2] - 2026-06-10
 
 ### Added
