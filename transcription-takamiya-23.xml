@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="takamiya-23.rnc" title="Schema for transcription of Takamiya 23" ?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
-    <teiHeader type="text">
+    <teiHeader>
         <fileDesc>
             <titleStmt>
                 <title>The Piers Plowman Electronic Archive: New Haven, Beinecke Library, Takamiya MS 23 (S)</title>
@@ -22,18 +22,17 @@
                 </respStmt>
             </titleStmt>
             <editionStmt>
-                <title n="version 0">A provisional machine-readable transcription</title>
+                <edition n="version 0">A provisional machine-readable transcription</edition>
             </editionStmt>
             <publicationStmt>
+                <distributor corresp="https://github.com/icornelius/s-takamiya-23/">GitHub</distributor>
+                <distributor corresp="https://zenodo.org/records/13955352">Zenodo</distributor>
                 <date>2024</date>
-		<distributor corresp="https://github.com/icornelius/s-takamiya-23/">GitHub</distributor>
-		<distributor corresp="https://zenodo.org/records/13955352">Zenodo</distributor>
                 <availability>
-                    <license target="https://creativecommons.org/licenses/by/4.0/">Distributed under a Creative Commons Attribution 4.0 International license</license>
+                    <licence target="https://creativecommons.org/licenses/by/4.0/">Distributed under a Creative Commons Attribution 4.0 International license</licence>
                 </availability>
             </publicationStmt>
             <sourceDesc>
-                <p>The transcription is based on archival-grade TIFF scans of New Haven, Beinecke Library, Takamiya MS 23, captured in the Beinecke Library's digitization lab in 2014 and spot-checked against the manuscript. Transcription policies are supplied in external documentation.</p>
                 <msDesc>
                     <msIdentifier>
                         <settlement>New Haven</settlement>
@@ -42,6 +41,7 @@
                     </msIdentifier>
                     <additional>
                         <surrogates>
+                            <p>The transcription is based on archival-grade TIFF scans of New Haven, Beinecke Library, Takamiya MS 23, captured in the Beinecke Library's digitization lab in 2014 and spot-checked against the manuscript.</p>
                             <bibl corresp="https://collections.library.yale.edu/catalog/16037448">William Langland, Piers the Plowman (Takamiya MS 23). General Collection, Beinecke Rare Book and Manuscript Library, Yale University.</bibl>
                         </surrogates>
                     </additional>
@@ -50,6 +50,7 @@
         </fileDesc>
         <encodingDesc>
             <editorialDecl>
+                <p>Transcription policies are supplied in external documentation.</p>
                 <p>
                     <list>
                         <head>Attribute Values</head>
@@ -71,9 +72,10 @@
                 <language ident="fr">French </language>
                 <language ident="la">Latin </language>
             </langUsage>
-            <handList>
-                <hand id="hand1"/>
-            </handList>
+            <handNotes>
+                <handNote xml:id="hand1"/>
+                <handNote xml:id="handx"/>
+            </handNotes>
         </profileDesc>
     </teiHeader>
     <text xml:id="TakamiyaMS">

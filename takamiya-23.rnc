@@ -12,12 +12,11 @@ att.xmlid = attribute xml:id { xsd:ID }
 # Elements and their attributes are defined in approximate order of
 # appearance
 
-teiheader = element teiHeader { att.headertype, filedesc, encodingdesc?, profiledesc }
-att.headertype = attribute type { "text" }
+teiheader = element teiHeader { filedesc, encodingdesc?, profiledesc }
 teitext = element text { att.xmlid, body }
 
 filedesc = element fileDesc { titlestmt, editionstmt, publicationstmt, sourcedesc }
-profiledesc = element profileDesc { langusage, handlist }
+profiledesc = element profileDesc { langusage, handnotes }
 
 # children of fileDesc
 
@@ -28,18 +27,18 @@ respstmt = element respStmt { resp_name, resp }
 resp_name = element name { text }
 resp = element resp { text }
 
-editionstmt = element editionStmt { ed_title }
-ed_title = element title { att.n, text }
+editionstmt = element editionStmt { edition }
+edition = element edition { att.n, text }
 
-publicationstmt = element publicationStmt { date, distributor+, availability }
+publicationstmt = element publicationStmt { distributor+, date, availability }
 date = element date { text }
 distributor = element distributor { att.corresp, text }
 att.corresp = attribute corresp { xsd:anyURI }
-availability = element availability { license }
-license = element license { att.target, text }
+availability = element availability { licence }
+licence = element licence { att.target, text }
 att.target = attribute target { xsd:anyURI }
 
-sourcedesc = element sourceDesc { paragraph, msdesc }
+sourcedesc = element sourceDesc { msdesc }
 paragraph = element p { text }
 msdesc = element msDesc { msidentifier, additional }
 msidentifier = element msIdentifier { settlement, repository, idno }
@@ -47,13 +46,13 @@ settlement = element settlement { text }
 repository = element repository { text }
 idno = element idno { text }
 additional = element additional { surrogates }
-surrogates = element surrogates { bibl }
+surrogates = element surrogates { paragraph, bibl }
 bibl = element bibl { att.corresp, text }
 
 # children of encodingDesc
 
 encodingdesc = element encodingDesc { editorialdecl }
-editorialdecl = element editorialDecl { decl_p }
+editorialdecl = element editorialDecl { paragraph, decl_p }
 decl_p = element p { attvalue_list }
 attvalue_list = element list { list_head, item+ }
 list_head = element head { text }
@@ -66,9 +65,8 @@ term = element term { text }
 langusage = element langUsage { language+ }
 language = element language { att.ident, text }
 att.ident = attribute ident { "en" | "fr" | "la" }
-handlist = element handList { hand }
-hand = element hand { att.handid, empty }
-att.handid = attribute id { text }
+handnotes = element handNotes { handnote+ }
+handnote = element handNote { att.xmlid, empty }
 
 # BODY
 #
