@@ -3,6 +3,16 @@
 This Changelog documents substantive changes to the repository contents.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- `transcription-takamiya-23.xml`: An `<encodingDesc>` in the `<teiHeader>`, defining the attribute values `tx` (textura) and `ul` (underlined) used in the transcription (6f3a3bd)
+
+### Changed
+
+- `takamiya-23.rnc`: Allow an optional `<encodingDesc>` in the `<teiHeader>` (475f3d9)
+
 ## [0.2] - 2026-06-10
 
 ### Added
